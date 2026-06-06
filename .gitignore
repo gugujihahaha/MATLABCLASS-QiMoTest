@@ -1,0 +1,68 @@
+# ==================== MATLAB ====================
+# MATLAB 自动保存文件
+*.asv
+*.m~
+
+# MATLAB 编译输出
+*.mex*
+*.p
+*.slxc
+*.mlappinstall
+*.mltbx
+
+# MATLAB 临时文件
+*.tmp
+*.temp
+
+# ==================== 文档 (不上传) ====================
+docs/
+
+# ==================== 提交作业 (不上传) ====================
+提交作业/
+提交作业.zip
+
+# ==================== 大文件 ====================
+# YALMIP 压缩包 (从 GitHub 下载的，不需要再上传)
+Code/yalmip_master.zip
+
+# ==================== IDE / 编辑器 ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==================== Python 虚拟环境 ====================
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ==================== 操作系统 ====================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+.Trash-*
+
+# ==================== 日志和临时 ====================
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls

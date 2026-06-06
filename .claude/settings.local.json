@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python -c ' *)",
+      "Bash(\"/d/Program Files/Matlab2019b/bin/matlab\" -batch \"load\\('Data/preprocessed_data.mat'\\); fprintf\\('=== 数据验证 ===\\\\n'\\); fprintf\\('allowed: %d x %d x %d, %d true entries\\\\n', size\\(allowed,1\\), size\\(allowed,2\\), size\\(allowed,3\\), sum\\(allowed\\(:\\)\\)\\); fprintf\\('yield nonzero: %d\\\\n', sum\\(yield\\(:\\)>0\\)\\); fprintf\\('cost nonzero: %d\\\\n', sum\\(cost\\(:\\)>0\\)\\); fprintf\\('price: %d nonzero, range [%.2f, %.2f]\\\\n', sum\\(price>0\\), min\\(price\\(price>0\\)\\), max\\(price\\(price>0\\)\\)\\); fprintf\\('Q: %d nonzero, total=%.0f\\\\n', sum\\(Q>0\\), sum\\(Q\\)\\); fprintf\\('area sum=%.1f\\\\n', sum\\(area\\)\\); fprintf\\('bean_history: %d plots\\\\n', sum\\(bean_history\\)\\); fprintf\\('nPlots=%d, nCrops=%d, nSeasons=%d\\\\n', nPlots, nCrops, nSeasons\\); fprintf\\('\\\\n--- Sample yield D1 crops ---\\\\n'\\); d1=find\\(strcmp\\(plotInfo.IDs,'D1'\\)\\); fprintf\\('D1 \\(index %d\\), area=%.1f\\\\n', d1, area\\(d1\\)\\); crops_w_yield=find\\(yield\\(d1,:\\)>0\\); fprintf\\('Crops with yield at D1:'\\); fprintf\\(' %d', crops_w_yield\\); fprintf\\('\\\\n'\\); fprintf\\('\\\\n--- Sample yield F1 crops ---\\\\n'\\); f1=find\\(strcmp\\(plotInfo.IDs,'F1'\\)\\); fprintf\\('F1 crops with yield:'\\); fprintf\\(' %d', find\\(yield\\(f1,:\\)>0\\)\\); fprintf\\('\\\\n'\\); fprintf\\('\\\\n--- Q top 10 ---\\\\n'\\); [qsort,qi]=sort\\(Q,'descend'\\); for k=1:min\\(10,length\\(qsort\\)\\), fprintf\\('crop %d: Q=%.0f\\\\n', qi\\(k\\), qsort\\(k\\)\\); end; fprintf\\('\\\\n=== 数据验证完成 ===\\\\n'\\);\" -nodisplay -nosplash)",
+      "Bash('/d/Program Files/Matlab2019b/bin/matlab' -batch ' *)",
+      "Bash(git clone *)",
+      "Bash(curl -L -o \"D:/MATLABClass/QiMoTest/Code/yalmip.zip\" \"https://github.com/yalmip/YALMIP/archive/refs/heads/master.zip\")",
+      "Bash(wget -O \"D:/MATLABClass/QiMoTest/Code/yalmip.zip\" \"https://github.com/yalmip/YALMIP/archive/refs/heads/master.zip\")",
+      "Bash(pandoc --version)",
+      "Bash(python -c \"import docx; print\\('python-docx available'\\)\")",
+      "Bash(pandoc docs/实验报告.md -o docs/实验报告.docx --from markdown+tex_math_dollars '--reference-doc=D:/MATLABClass/QiMoTest/docs/~$期末大作业.docx')",
+      "Bash(pandoc docs/实验报告.md -o docs/实验报告.docx --from markdown+tex_math_dollars -V mainfont=SimSun -V CJKmainfont=SimSun --pdf-engine=xelatex)",
+      "Bash(pandoc \"docs/实验报告.md\" -o \"docs/实验报告.docx\")",
+      "Bash(pandoc 实验报告.md -o 实验报告.docx --from markdown+tex_math_dollars --resource-path=..)",
+      "Bash(pandoc 实验报告.md -o 实验报告.pdf --from markdown+tex_math_dollars --pdf-engine=xelatex -V mainfont=SimSun -V sansfont=SimHei -V monofont=SimSun -V CJKmainfont=SimSun -V geometry:margin=2.5cm --resource-path=..)",
+      "Bash(\"/d/Program Files/Matlab2019b/bin/matlab\" -batch \"addpath\\('Code'\\); gen_fig10\\(\\);\" -nodisplay -nosplash)",
+      "Bash(pip install *)",
+      "Bash(python Code/create_documents.py)",
+      "Bash(python *)",
+      "Bash(awk '{print $2\": \"$1\" bytes\"}')",
+      "Bash(taskkill /F /IM matlab.exe)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(\"/d/Program Files/Matlab2019b/bin/matlab\" -batch \"addpath\\(genpath\\('Code/YALMIP-master'\\)\\); addpath\\('Code'\\); run\\('Code/regenerate_all_figures.m'\\);\" -nodisplay -nosplash)",
+      "Bash(\"/d/Program Files/Matlab2019b/bin/matlab\" -batch \"addpath\\(genpath\\('Code/YALMIP-master'\\)\\);addpath\\('Code'\\);run\\('Code/final_fix.m'\\);\" -nodisplay -nosplash)",
+      "Bash(cp \"docs/实验报告_1780710439.docx\" \"提交作业/实验报告.docx\")",
+      "Bash(cp \"docs/参赛论文_1780710439.docx\" \"提交作业/参赛论文.docx\")",
+      "Bash(cp Code/preprocess_data.m Code/model_builder.m Code/solve_problem1.m Code/solve_problem2.m Code/solve_problem3.m \"提交作业/Code/\")",
+      "Bash(cp Result/result1_1.xlsx Result/result1_2.xlsx Result/result2.xlsx \"提交作业/Result/\")",
+      "Bash(cp Data/preprocessed_data.mat \"提交作业/Data/\")",
+      "Bash(cp preprocess_data.m \"提交作业/Code/\")",
+      "Bash(cp Code/model_builder.m Code/solve_problem1.m Code/solve_problem2.m Code/solve_problem3.m \"提交作业/Code/\")",
+      "Bash(rm -f 提交作业.zip)",
+      "Bash(zip -r 提交作业.zip 提交作业/ -x \"*.pyc\" -x \"__pycache__/*\")"
+    ]
+  }
+}
